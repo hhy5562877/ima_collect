@@ -1,0 +1,38 @@
+# 数据与产物：绝对不入库
+data/
+*.har
+*.json
+!samples/*.json
+*.csv
+!samples/*.csv
+*.md
+!docs/*.md
+!research/*.md
+!README.md
+
+# 票据与密钥
+session.json
+*_cred.json
+aes_key.txt
+*.pem
+
+# 下载正文
+full/
+docs/**/*.md
+*.pdf
+*.docx
+*.jpg
+*.png
+*.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# 本地临时
+*.log
+*.state/
+*.part

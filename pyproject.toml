@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ima-collect"
+version = "1.0.0"
+description = "ima.copilot 知识库采集工具链：票据获取、加密通道、全库换签与落地"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "pycryptodome>=3.19",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ima-refresh = "scripts.01_refresh_signed_urls:main"
+
+[tool.setuptools]
+packages = ["ima_collect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

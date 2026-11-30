@@ -1,0 +1,31 @@
+{
+  "_note": "脱敏样例：结构真实，URL 主机、签名、object_id 均为占位",
+  "schema": 1,
+  "generated_at": "1970-01-01T00:00:00Z",
+  "param_reference": {
+    "t": "十六进制 Unix 秒（签名过期时间）",
+    "sign": "40 hex，服务端 STS 生成",
+    "media_title": "urlencode 后的文档标题",
+    "response-content-type": "text/markdown; charset=utf-8"
+  },
+  "counts": { "objects": 1, "items": 1 },
+  "objects": [
+    {
+      "object_id": "OBJECT_ID_PLACEHOLDER.md",
+      "object_kind": "md_fulltext",
+      "media_id": "MEDIA_ID_PLACEHOLDER",
+      "media_title": "TITLE_PLACEHOLDER.md",
+      "urls": [
+        "https://COS_HOST/5/BUCKET/file_manager/OBJECT_ID_PLACEHOLDER.md?media_id=MEDIA_ID_PLACEHOLDER&sign=SIGN_PLACEHOLDER&t=00000000"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "object_id": "OBJECT_ID_PLACEHOLDER.md",
+      "url": "https://COS_HOST/5/BUCKET/file_manager/OBJECT_ID_PLACEHOLDER.md?sign=SIGN_PLACEHOLDER&t=00000000",
+      "t_unix": 0,
+      "source_label": "加密解密"
+    }
+  ]
+}
