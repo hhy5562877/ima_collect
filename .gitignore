@@ -1,38 +1,37 @@
-# 数据与产物：绝对不入库
+# ---- 数据与产物：绝对不入库 ----
 data/
 *.har
-*.json
-!samples/*.json
-*.csv
-!samples/*.csv
-*.md
-!docs/*.md
-!research/*.md
-!README.md
-
-# 票据与密钥
+*.state/
+*.part
+*.log
 session.json
 *_cred.json
 aes_key.txt
 *.pem
 
-# 下载正文
+# 采集正文与封面
 full/
-docs/**/*.md
-*.pdf
-*.docx
-*.jpg
-*.png
-*.html
+attachments/
 
-# Python
+# 生成的清单（体积大且含真实签名）
+full.manifest.csv
+signed_urls_refreshed.json
+refresh_crawl.json
+media_enum.json
+inventory.json
+auth_replay.json
+decrypted_media.json
+
+# 保留 schema 样例
+!samples/*.json
+!samples/*.csv
+
+# ---- Python ----
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 *.egg-info/
 .pytest_cache/
-
-# 本地临时
-*.log
-*.state/
-*.part
+build/
+dist/
